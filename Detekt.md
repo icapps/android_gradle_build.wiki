@@ -1,0 +1,1 @@
+Documentation for Detekt will come here
