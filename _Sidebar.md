@@ -1,4 +1,5 @@
 # Home [🏠](https://github.com/icapps/android_gradle_build/wiki)
-* [Detekt](https://github.com/icapps/android_gradle_build/wiki/Detekt)
+* [AppCenter](https://github.com/icapps/android_gradle_build/wiki/AppCenter)
 * [Translations](https://github.com/icapps/android_gradle_build/wiki/Translations)
+* [Detekt](https://github.com/icapps/android_gradle_build/wiki/Detekt)
 * [PR](https://github.com/icapps/android_gradle_build/wiki/PR)
