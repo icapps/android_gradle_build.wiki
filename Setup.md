@@ -1,5 +1,3 @@
-**Setup**
-
 [ ![Download](https://api.bintray.com/packages/icapps/maven/icapps-build-gradle-plugin/images/download.svg) ](https://bintray.com/icapps/maven/icapps-build-gradle-plugin/_latestVersion)
 
 Import in root gradle 
