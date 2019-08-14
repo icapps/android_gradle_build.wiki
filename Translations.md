@@ -9,3 +9,7 @@ The icapps translations tool will replace all your translations given on your co
 To enable icapps translations you need to make sure that you have done the [Setup](https://github.com/icapps/android_gradle_build/wiki/Setup) before you continue with this post. 
 
 ### Configure icapps translations
+
+### Extra info
+
+If you want more extra info you should look at the [original plugin itself](https://github.com/Chimerapps/icapps-translations-gradle-plugin)
