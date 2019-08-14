@@ -14,6 +14,3 @@ Before you want to use the plugin you set to it up in your project. Follow the [
 
 The point of this plugin is that everything is plug and play. You should not be importing the libraries yourself and applying the plugins. That is all done by this plugin. You only have to apply this plugin. And we will enable, apply all the rest. 
 
-### Questions?
-
-If you have any questions contact koen.vanlooveren@icapps.com or ask a question here in the [issue section](https://github.com/icapps/android_gradle_build/issues)
