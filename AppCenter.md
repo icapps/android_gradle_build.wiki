@@ -13,6 +13,49 @@ To enable AppCenter you need to make sure that you have done the [Setup](https:/
 
 ### Configure AppCenter
 
+#### AppCenter
+
+```
+    appCenter{
+        apiKey = 'your-api-key'
+        appOwner = 'your-organization-name'
+        applicationIdToAppName = { applicationId ->
+            return 'your-appcenter-app-name'
+        }
+    }
+```
+
+#### All config options
+
+```
+    appCenter {
+        apiKey = '<your api key here>'
+        appOwner = '<your appcenter app owner name here>'
+        notifyTesters = false
+        releaseNotes = '<your release notes here, markdown is supported by appcenter>'
+    
+        //Provide one of variantToAppName, applicationIdToAppName, flavorToAppName.
+        //These methods can return null if this variant/app name does not support uploading to appcenter
+        //NOTE: If the appname could not be found, no corresponding task will be generated
+        //The app name is resolverd in the following order: applicationIdToAppName -> variantToAppName -> flavorToAppName
+        applicationIdToAppName = { applicationId ->
+            //Map application ids to appcenter app name
+            return '<appcenter app name for this application id>'
+        }
+        flavorToAppName = { flavorName ->
+            //Map flavors to appcenter app name
+            return '<appcenter app name for this flavor>'
+        }
+        variantToAppName = { variantName ->
+            //Map variants to appcenter app name
+            return '<appcenter app name for this variant>'
+        }
+        
+        //Which testers or groups to distribute to. Defaults to 'collaborators'. Must contain at least 1 entry
+        testers = ['collaborators', ...]
+    }
+```
+
 ### Extra info
 
 If you want more extra info you should look at the [original plugin itself](https://github.com/Chimerapps/gradle-appcenter-android-plugin)
