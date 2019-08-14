@@ -13,3 +13,8 @@ To enable detekt you need to make sure that you have done the [Setup](https://gi
 
 ### Configure detekt
 
+
+### Extra info
+
+If you want more extra info you should look at the [original plugin itself](https://github.com/arturbosch/detekt)
+
