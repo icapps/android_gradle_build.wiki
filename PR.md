@@ -1,8 +1,8 @@
-For our pull request jobs we want to have an easy task that can be run. To check if our code still meets all our requirements.
+For our pull request jobs, we want to have an easy task that can be run. To check if our code still meets all our requirements.
 
 ### What is it?
 
-In the pr job we combine al the code checks and validations configured in in this plugin.
+In the pr job, we combine al the code checks and validations configured in this plugin.
 
  - detekt
  - lint
