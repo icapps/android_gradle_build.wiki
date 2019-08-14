@@ -13,7 +13,7 @@ To enable AppCenter you need to make sure that you have done the [Setup](https:/
 
 ### Configure AppCenter
 
-#### AppCenter
+#### Simple config
 
 ```
     appCenter{
