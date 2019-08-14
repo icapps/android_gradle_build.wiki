@@ -1,3 +1,3 @@
 ### Questions?
 
-If you have any questions contact koen.vanlooveren@icapps.com or ask a question here in the [issue section](https://github.com/icapps/android_gradle_build/issues)
+If you have any questions, issues or errors with or about the plugin, contact koen.vanlooveren@icapps.com or create a new [issue](https://github.com/icapps/android_gradle_build/issues) on github
