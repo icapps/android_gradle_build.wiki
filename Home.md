@@ -1,5 +1,3 @@
-### Android Gradle Build Plugin###
-
 **Getting Started**
 
 This readme is purly for using the basic config and how you should setup the plugin. Check the [Wiki](https://github.com/icapps/android_gradle_build/wiki) for a specific configuration
