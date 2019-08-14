@@ -1,97 +1,19 @@
-**Getting Started**
+### What is it??
 
-This readme is purly for using the basic config and how you should setup the plugin. Check the [Wiki](https://github.com/icapps/android_gradle_build/wiki) for a specific configuration
+This plugin combines a couple of other plugins to make it easy to setup a new project. And have only 1 centralized configuration with default options provided by the icapps android team.
 
-**Setup**
+### Before you start
+
+Before you want to use the plugin you set to it up in your project. Follow the [Setup](https://github.com/icapps/android_gradle_build/wiki/Setup) page to get started with this plugin.
+
+### What is the current version of this plugin?
 
 [ ![Download](https://api.bintray.com/packages/icapps/maven/icapps-build-gradle-plugin/images/download.svg) ](https://bintray.com/icapps/maven/icapps-build-gradle-plugin/_latestVersion)
 
-Import in root gradle 
+### Do I need to manage my own versions?
 
-```
-    buildscript {
-        repositories {
-            ...
-        	maven { url "https://dl.bintray.com/icapps/maven" }
-            maven { url "https://dl.bintray.com/nicolaverbeeck/maven" }
-            ...
-        }
-        dependencies {
-            ...
-            classpath "com.icapps.build.gradle:plugin:$icapps_build_gradle_plugin"
-            ...
-        }
-    }
-```
-  
-Apply the plugin by adding next command at the top of your app/build.gradle file
+The point of this plugin is that everything is plug and play. You should not be importing the libraries yourself and applying the plugins. That is all done by this plugin. You only have to apply this plugin. And we will enable, apply all the rest. 
 
-    apply plugin: 'icapps-build-gradle-plugin'
+### Questions?
 
-**Config**
-
-Add the `iCappsBuildConfig` at the bottom of you `app/build.gradle` file 
-
-- detekt will be enabled
-
-- pr will be enabled with the correct `lineVariant` and `unitTestVariant`
-
-- translations will be enabled with the given `apiKey`
-
-- playStore will be enabled with the given `serviceAccountEmail` and `pk12File`
-
-```
-    iCappsBuildConfig {
-        
-        detekt {
-        }
-       
-        pr {
-            lintVariant = "your-variant-for-lint-check"
-            unitTestVariant = "your-variant-for-unit-testing"
-        }
-    
-        translations {
-            apiKey = "your-icapps-translations-api-key"
-        }
-        
-        appCenter {
-            apiKey = 'your-api-key'
-            appOwner = 'your-organization-name'
-            applicationIdToAppName = { applicationId ->
-                return 'your-appcenter-app-name'
-            }
-        }
-        
-        playStore { 
-            serviceAccountEmail = 'your-play-store-account-email'
-            pk12File = file("${projectDir}/signing/key.p12")
-        }
-        
-        bitbucket {
-            user = "repoOwner"
-            token = System.getenv('BITBUCKET_APP_KEY')
-            tokenUser = System.getenv('BITBUCKET_USER')
-        }
-    }
-```
-
-**Wiki Pages**
-
-We added wiki pages to make sure we have better documentation with a clean getting started README
-
-Extra info about:
-
-- [General Info](https://github.com/icapps/android_gradle_build/wiki)
-
-- [Detekt](https://github.com/icapps/android_gradle_build/wiki/detekt)
-
-- [Pr](https://github.com/icapps/android_gradle_build/wiki/pr)
-
-- [Translations](https://github.com/icapps/android_gradle_build/wiki/Translations)
-
-- [AppCenter](https://github.com/icapps/android_gradle_build/wiki/AppCenter)
-
-- [PlayStore](https://github.com/icapps/android_gradle_build/wiki/PlayStore)
-
-- [Bitbucket](https://github.com/icapps/android_gradle_build/wiki/Bitbucket)
+If you have any questions contact koen.vanlooveren@icapps.com or ask a question here in the [issue section](https://github.com/icapps/android_gradle_build/issues)
