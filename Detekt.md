@@ -13,6 +13,22 @@ To enable detekt you need to make sure that you have done the [Setup](https://gi
 
 ### Configure detekt
 
+#### Simple config
+```
+    detekt {
+    }
+```
+
+#### Extra config
+```
+    detekt {
+        input = files("src/main/kotlin")                                //Sources folder
+        filters = ".*/resources/.*,.*/build/.*"                         //Files that match filter will not be tested
+        config = files("$projectDir/../codecheck/detekt-config.yml")    //Detekt config that will be used
+        baseline = file("$projectDir/../codecheck/detekt-baseline.xml") //Baseline for code or files that should not be checked.
+        failFast = true                                                 //failfast when only 1 error occurs
+    }
+```
 
 ### Extra info
 
