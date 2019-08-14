@@ -1,4 +1,5 @@
 # Home [🏠](https://github.com/icapps/android_gradle_build/wiki)
+* [Setup](https://github.com/icapps/android_gradle_build/wiki/Setup)
 * [Detekt](https://github.com/icapps/android_gradle_build/wiki/Detekt)
 * [PR](https://github.com/icapps/android_gradle_build/wiki/PR)
 * [Bitbucket](https://github.com/icapps/android_gradle_build/wiki/Bitbucket)
