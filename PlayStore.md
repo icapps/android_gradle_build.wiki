@@ -3,9 +3,9 @@
 
 ### What is it?
 
-PlayStoe will allow you to upload your apk to PlayStore with 1 command. This is handled by the [PlayStore Publisher Plugin](https://github.com/Triple-T/gradle-play-publisher). This plugin has only included the AppCenter plugin to make sure we have only 1 config file in our build.gradle. This makes it easy to setup a new project.
+PlayStore will allow you to upload your apk to PlayStore with 1 command. This is handled by the [PlayStore Publisher Plugin](https://github.com/Triple-T/gradle-play-publisher). This plugin has only included the PlayStore Publisher plugin to make sure we have only 1 config file in our build.gradle. This makes it easy to setup a new project.
 
-This plugin will handle the version of AppCenter for you so there is no need to import or define a PlayStore Publisher plugin version. This plugin should always be using the last version of PlayStore Publisher plugin. If this is not the case. [Please create a GitHub issue for it.](https://github.com/icapps/android_gradle_build/issues/new)
+This plugin will handle the version of PlayStore Publisher plugin for you so there is no need to import or define a PlayStore Publisher plugin version. This plugin should always be using the last version of PlayStore Publisher plugin. If this is not the case. [Please create a GitHub issue for it.](https://github.com/icapps/android_gradle_build/issues/new)
 
 ### Before you start
 
