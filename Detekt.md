@@ -1,6 +1,13 @@
 [Detekt](https://github.com/arturbosch/detekt) is used to make sure we keep a clean and consistent code style.
 
-### How to enable Detekt.
+### What is it?
+
+Detekt is a plugin that can be used for code checks to make sure your code always meets the team requirements.
+You can define your own rules but this plugin gives you a default set of rules defined by the android team at icapps. [Baseline](https://github.com/icapps/android_gradle_build/blob/master/src/main/resources/default-baseline.xml) & [Rule Set](https://github.com/icapps/android_gradle_build/blob/master/src/main/resources/default-detekt.yml)
+
+This plugin will handle the version of detekt for you so there is no need to import or define a detekt version. This plugin should always be using the last version of detekt. If this is not the case. [Please create a github issue for it.](https://github.com/icapps/android_gradle_build/issues/new)
+
+### Before you start.
 
 To enable detekt you need to make sure that you have done the [Setup](https://github.com/icapps/android_gradle_build/wiki/Setup) before you continue with this post. 
 
